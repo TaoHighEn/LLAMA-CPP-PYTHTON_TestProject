@@ -1,0 +1,14 @@
+# Core inference
+llama-cpp-python>=0.2.56
+
+# Model downloading
+huggingface_hub>=0.21.0
+
+# AWQ support (GPU required)
+autoawq>=0.2.0
+torch>=2.1.0
+
+# Utilities
+rich>=13.7.0
+psutil>=5.9.0
+tqdm>=4.66.0

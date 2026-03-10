@@ -1,0 +1,13 @@
+[
+  {
+    "key": "Q4_K_M",
+    "desc": "4-bit Medium — 推薦平衡選項",
+    "file_size_mb": 3891.9,
+    "load_time_s": 2.22,
+    "ram_delta_mb": 6922.0,
+    "avg_tok_sec": 7.8,
+    "avg_tokens": 150.0,
+    "avg_time_s": 19.15,
+    "output": "Overfitting is a common problem in machine learning where a model is trained too well on a limited dataset and fails to generalize well to new, unseen data. This occurs when a model is too complex and has too many parameters relative to the amount of training data available. As a result, the model becomes overly specialized to the training data and is unable to adapt to new data.\nTo prevent overfitting, there are several techniques that can be used, including:\n1. **Regularization**: This involves adding a penalty term to the loss function to discourage large weights. L1 and L2 regularization are common techniques used to reduce the magnitude of model weights and prevent overfitting."
+  }
+]
